@@ -1,4 +1,6 @@
 # Number Guessing Game 🎮
+<img width="1049" height="888" alt="image" src="https://github.com/user-attachments/assets/bad466f4-8000-49c9-846e-f7660b3ae1e1" />
+
 
 A colorful and interactive Number Guessing Game built using Python.  
 This project includes difficulty levels, score tracking, hints, best score system, and a secret cheat code 😄
